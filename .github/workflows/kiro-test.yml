@@ -1,0 +1,10 @@
+name: Test Workflow
+on:
+  workflow_dispatch:
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say Hello
+        run: echo "Hello from Kiro test!"
