@@ -7,4 +7,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Say Hello
-        run: echo "Hello from Kiro test!"
+        run: echo 'Hello from Kiro test!'
